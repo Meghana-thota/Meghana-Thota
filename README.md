@@ -16,6 +16,13 @@ I’m actively seeking full-time roles such as AI Engineer, ML Engineer, Data Sc
 
 📧 Reach me at: meghanathota13@gmail.com
 
+## 🌬️ Open Source – Apache Airflow
+
+Merged contributions to [Apache Airflow](https://github.com/apache/airflow):
+
+<!-- AIRFLOW-PRS:START -->
+<!-- AIRFLOW-PRS:END -->
+
 ## My Skills 
 - Machine Learning
 - AI

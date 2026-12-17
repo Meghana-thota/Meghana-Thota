@@ -1,0 +1,40 @@
+name: Update Airflow PRs
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/airflow-prs.yml"]
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build PR list
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh api -X GET search/issues \
+            -f q='repo:apache/airflow author:Meghana-thota is:pr is:merged' \
+            -f per_page=100 \
+            --jq '.items | sort_by(.pull_request.merged_at) | reverse | .[] | "- [#\(.number)](\(.html_url)) – \(.title)"' > prs.md
+          python3 - <<'EOF'
+          import re
+          readme = open("README.md").read()
+          prs = open("prs.md").read().strip()
+          new = f"<!-- AIRFLOW-PRS:START -->\n{prs}\n<!-- AIRFLOW-PRS:END -->"
+          readme = re.sub(r"<!-- AIRFLOW-PRS:START -->.*?<!-- AIRFLOW-PRS:END -->",
+                          lambda m: new, readme, flags=re.S)
+          open("README.md", "w").write(readme)
+          EOF
+          rm prs.md
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || git commit -m "Update Airflow PR list"
+          git push
