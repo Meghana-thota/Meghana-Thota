@@ -1,20 +1,14 @@
 # Meghana Thota
 
-👋 Hi there!
+👋 Hi, I'm **Meghana Thota**, an AI Engineer at **Reliance Jio** in Texas.
 
-I’m Meghana Thota, an AI Engineer at LVC Solutions, where I build autonomous AI agents that power a next-generation scheduling chatbot — capable of understanding, reasoning, and acting independently.
+I build production ML and AI systems for 4G/5G telecom networks. My work covers large-scale data pipelines with Apache Airflow and ClickHouse, natural-language-to-SQL tools that let engineers query network data in plain English, and multi-agent AI applications. I've also worked on ML models for network health and anomaly detection.
 
-One of my recent builds is the Patient Profile Agent, which fetches structured patient data in JSON format from EHR systems using only a patient ID. Another, the Dictation Agent, converts long medical conversations into concise, structured summaries using OpenAI Whisper-Large, GPT-4o, and LLaMA models.
+Previously, at LVC Solutions, I built autonomous AI agents for healthcare scheduling, including EHR data retrieval and medical dictation summarization, on Kafka and AWS.
 
-To support these systems, I design Kafka-based data pipelines (Bronze → Silver → Gold layers) and leverage AWS (EC2, S3, DynamoDB, SageMaker, Bedrock) for scalable orchestration and deployment. I also build CI/CD pipelines for seamless model updates and explore frameworks like LangChain, LangGraph, RAG, and multi-agent coordination patterns (MCP) to create intelligent, self-collaborating AI ecosystems.
+Outside work, I contribute to **Apache Airflow**, write about AI and ML on [Medium](https://medium.com/@meghanathota13), and I'm learning Spanish 🇪🇸.
 
-In parallel, I developed an end-to-end Retail Data Analytics Pipeline — a serverless AWS project using S3, Lambda, Glue, Athena, and QuickSight, transforming raw retail sales data into actionable dashboards through fully automated ETL workflows.
-
-Beyond engineering, I love writing about AI and ML on Medium, learning new languages (currently Spanish 🇪🇸), and collaborating on deep learning projects or research papers.
-
-I’m actively seeking full-time roles such as AI Engineer, ML Engineer, Data Scientist, Prompt Engineer, or Deep Learning Engineer, and open to collaborations in applied AI research.
-
-📧 Reach me at: meghanathota13@gmail.com
+📧 meghanathota13@gmail.com
 
 ## 🌬️ Open Source – Apache Airflow
 
@@ -25,25 +19,8 @@ Merged contributions to [Apache Airflow](https://github.com/apache/airflow):
 - [#78990](https://github.com/apache/airflow/pull/78990) – Fix example_asset_with_watchers schedule to trigger on any asset (OR)
 <!-- AIRFLOW-PRS:END -->
 
-## My Skills 
-- Machine Learning
-- AI
-- RAG
-- MCP
-- Agentic AI
-- Langchain
-- Apache AirFlow
-- Astro
-- PostgreSQL
-- Deep Learning
-- SQL
-- LLMs
-- LCMs
-- NLP
-- Python
-- Data Science
-- AWS
-- CNN and AE's
-  
+## 🛠️ Skills
 
-
+**AI/ML:** Machine Learning, Deep Learning, LLMs, NLP, RAG, Agentic AI, MCP, LangChain, CNNs & Autoencoders
+**Data Engineering:** Apache Airflow, Astro, ClickHouse, Kafka, PostgreSQL, SQL
+**Cloud & Languages:** AWS, Python
