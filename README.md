@@ -21,6 +21,8 @@ I’m actively seeking full-time roles such as AI Engineer, ML Engineer, Data Sc
 Merged contributions to [Apache Airflow](https://github.com/apache/airflow):
 
 <!-- AIRFLOW-PRS:START -->
+- [#78994](https://github.com/apache/airflow/pull/78994) – Log Iceberg watcher waiting reason at info, once per change
+- [#78990](https://github.com/apache/airflow/pull/78990) – Fix example_asset_with_watchers schedule to trigger on any asset (OR)
 <!-- AIRFLOW-PRS:END -->
 
 ## My Skills 
